@@ -1,2 +1,3 @@
-AI Enhanced Game Balancing
-- CmpE 492 Project
+AI-Enhanced Game Balancing
+
+CmpE 492 Project
