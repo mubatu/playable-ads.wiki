@@ -1,4 +1,4 @@
-CmpE 492 Project
+# CmpE 492 Project
 
-Pages:
+### Pages:
 - [Ad Networks](https://github.com/mubatu/playable-ads/wiki/Ad-Networks)
