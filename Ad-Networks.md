@@ -3,7 +3,13 @@
   - Both single .html and .zip files are supported.
   - Max 5 MB
 
-### [Tiktok](https://ads.tiktok.com/help/article/playable-ads?lang=en)
+### [Tiktok Ads Manager](https://ads.tiktok.com/help/article/playable-ads?lang=en)
 - [Technical requirements:](https://ads.tiktok.com/help/article/playable-ads?lang=en)
   - Only .zip file is supported.
   - Max 5 MB
+
+### [Google Ads](https://support.google.com/google-ads/answer/9981650?hl=en)
+- [Technical requirements:](https://support.google.com/google-ads/answer/9981650?hl=en)
+  - Only .zip file is supported.
+  - Max 5 MB for a .zip file
+  - Can upload up to 20 .zip files for each ad group.
