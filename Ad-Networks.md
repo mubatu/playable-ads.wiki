@@ -18,3 +18,7 @@
 ### [AppLovin](https://p.applov.in/playablePreview?create=1)
 - Only a single .html file is supported.
 - Max 5 MB.
+
+### [ironSource (Unity LevelPlay)](https://developers.is.com/ironsource-mobile/general/interactive-requirements/)
+- Only a single .html file is supported.
+- Max 5 MB.
