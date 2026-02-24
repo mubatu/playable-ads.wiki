@@ -1,5 +1,3 @@
-# Initial Set Up For Projects
-
 This page specifies the project structure for upcoming projects.
 
 ## Installing Three.js:
