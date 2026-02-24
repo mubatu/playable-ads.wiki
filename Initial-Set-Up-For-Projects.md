@@ -9,8 +9,8 @@ The commands to execute are here in order:
 ```
 npm init -y 
 npm install --save three
-npx vite 
 npm install --save-dev vite
+npx vite
 ```
 Example console output:
 
