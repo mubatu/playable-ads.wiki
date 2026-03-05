@@ -7,7 +7,7 @@
 
 ## Why use Phaser and Three together?
 
-- **`.glb` file usage:** Three supports `.glb`files, see [here](https://private-user-images.githubusercontent.com/92534371/558741259-daf67a03-b5e0-4d9b-b570-ee0a9a732fdc.mp4?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzI3MTk2MTMsIm5iZiI6MTc3MjcxOTMxMywicGF0aCI6Ii85MjUzNDM3MS81NTg3NDEyNTktZGFmNjdhMDMtYjVlMC00ZDliLWI1NzAtZWUwYTlhNzMyZmRjLm1wND9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjAzMDUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwMzA1VDE0MDE1M1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWY1NDg0YTk4YTgxNzIxMjY5ZDVmNTY4NTczZGMzZGZlMDdmNGY4OTZmY2Y3NWQxMTM4MjY0ZTFiNDQ0OWRmNmMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.Dc_Ud7g3boKlIqPVPbcd1gYkD8Zcw7Slb-LrECY_j2o)
+- **`.glb` file usage:** Three supports `.glb`files, see [here](https://github.com/mubatu/playable-ads/wiki/Game-Templates)
 - **Efficient import:** We are able to include only the parts we need like rendering or rotating an object.
 
 ## Suggested Structure:
