@@ -34,6 +34,6 @@ I also developed a process in which we can simply type `npm run generate-ad` and
 
 ## What to do next in my part?
 
-- Phaser [pricing](https://phaser.io/pricing) looks expensive so as a part of our project, we may need to develop an editor.
+- Phaser itself is open source. However, Phaser also offers [paid tooling](https://phaser.io/pricing) such as Phaser Editor. Depending on the needs of the project, we may decide whether to use these tools or build internal tooling.
 - I haven't tried an animation with `.glb` files. There are [animation examples](https://threejs.org/examples/) in the docs. Hopefully we can make one work for the next week too.
 - Now that we can see a `.glb` work properly, we can try exporting a model directly from Unity.
