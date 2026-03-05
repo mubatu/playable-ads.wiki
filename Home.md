@@ -3,8 +3,8 @@
 ### Pages:
 - Week 0 - Feb 12
 - Week 1 - Feb 19:
-- [Ad Networks](https://github.com/mubatu/playable-ads/wiki/Ad-Networks)
-- [Example Games](https://github.com/mubatu/playable-ads/wiki/Game-Templates)
+  - [Ad Networks](https://github.com/mubatu/playable-ads/wiki/Ad-Networks)
+  - [Example Games](https://github.com/mubatu/playable-ads/wiki/Game-Templates)
 - Week 2 - Feb 26
 - Week 3 - March 5:
   - [Set Up Three Js](https://github.com/mubatu/playable-ads/wiki/Initial-Set-Up-For-Projects)
