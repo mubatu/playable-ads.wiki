@@ -3,4 +3,5 @@
 ### Pages:
 - [Ad Networks](https://github.com/mubatu/playable-ads/wiki/Ad-Networks)
 - [Example Games](https://github.com/mubatu/playable-ads/wiki/Game-Templates)
-- [Set Up](https://github.com/mubatu/playable-ads/wiki/Initial-Set-Up-For-Projects)
+- [Set Up Three Js](https://github.com/mubatu/playable-ads/wiki/Initial-Set-Up-For-Projects)
+- [Set Up Three And Phaser](https://github.com/mubatu/playable-ads/wiki/Phaser-Js-%E2%80%90-Three-Js)
