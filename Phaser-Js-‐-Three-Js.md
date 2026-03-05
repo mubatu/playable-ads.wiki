@@ -14,7 +14,7 @@
 
 A working structure including both phaser and three will quicken and enhance the development process.
 
-So as a part of today's work, I set up a structure that mainly relies on Phaser for basic input handling and 2D renders like 2D objects or buttons. I integrated Three such that we are able to render 3D objects too.
+So as a part of this week's work, I set up a structure that mainly relies on Phaser for basic input handling and 2D renders like 2D objects or buttons. I integrated Three such that we are able to render 3D objects too.
 
 Phaser listens to UI events and publishes events  like `pointerdown` and `pointermove` throws events that Three listens to.
 
