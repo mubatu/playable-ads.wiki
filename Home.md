@@ -1,8 +1,8 @@
 # CmpE 492 Project
 
 ### Pages:
-- Week 0 - Feb 12
-- Week 1 - Feb 19:
+> Week 0 - Feb 12
+> Week 1 - Feb 19:
   - [Ad Networks](https://github.com/mubatu/playable-ads/wiki/Ad-Networks)
   - [Example Games](https://github.com/mubatu/playable-ads/wiki/Game-Templates)
 - Week 2 - Feb 26
