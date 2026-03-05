@@ -1,5 +1,30 @@
+## Import
+Both **Three.js** and **PixiJS** are typically imported the same way in modern JavaScript projects.
 
+#### Example 1: ES Module imports
 
+```js
+// Three.js (ESM)
+import * as THREE from "three";
+
+// PixiJS (ESM)
+import * as PIXI from "pixi.js";
+```
+#### Example 2: CDN imports
+
+```html
+<script type="module">
+  // Three.js via CDN (ESM)
+  import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js";
+
+  // PixiJS via CDN (ESM)
+  import * as PIXI from "https://cdn.jsdelivr.net/npm/pixi.js@8/dist/pixi.mjs";
+
+  console.log(THREE, PIXI);
+</script>
+```
+
+## Comparison
 | Category                      | Three.js                                                                              | PixiJS                                                                             |
 | ----------------------------- | ------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
 | Primary use                   | 3D rendering/engine                                                                   | 2D rendering/engine                                                                |
