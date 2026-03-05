@@ -1,3 +1,7 @@
+## PixiJS Examples
+- [Examples v4](https://pixijs.io/examples-v4/#/demos-basic/container.js)
+- [Examples v5+](https://pixijs.com/8.x/examples)
+
 ## Import
 Both **Three.js** and **PixiJS** are typically imported the same way in modern JavaScript projects.
 
